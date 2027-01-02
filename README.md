@@ -66,7 +66,7 @@ As capturas vêm das fixtures do Roborazzi: telas renderizadas pelos testes com 
 
 ## 7. Como rodar
 
-Pré-requisitos: JDK 21 e Android SDK com a plataforma 37 (`platforms;android-37.0`) e as ferramentas de build.
+Pré-requisitos: JDK 21 e Android SDK com a plataforma 37.1 (`platforms;android-37.1`) e as ferramentas de build.
 
 ```bash
 git clone https://github.com/pedrohrsm-crypto/Mobile-App-Moto.git
