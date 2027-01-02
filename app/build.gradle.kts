@@ -26,8 +26,13 @@ if (faltandoAssinatura.isNotEmpty() && faltandoAssinatura.size < variaveisAssina
 
 android {
     namespace = "com.pedrohrsm.diariodebordo"
-    // compileSdk 37 porque androidx.core 1.19 exige; targetSdk 36 é a exigência atual da Play.
-    compileSdk = 37
+    // compileSdk 37.1 porque o Compose 1.13 exige; targetSdk 36 é a exigência atual da Play.
+    compileSdk {
+        version =
+            release(37) {
+                minorApiLevel = 1
+            }
+    }
 
     defaultConfig {
         applicationId = "com.pedrohrsm.diariodebordo"

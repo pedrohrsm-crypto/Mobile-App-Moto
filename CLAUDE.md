@@ -10,7 +10,7 @@ Framework: v2.0 (https://github.com/pedrohrsm-crypto/framework-aprendido)
 ## Stack e versões
 - Android nativo em Kotlin, Jetpack Compose + Material 3, MVVM com Hilt, Coroutines/Flow, Room, WorkManager. Plano em `docs/plano-de-produto.md` e `docs/offline-first.md`.
 - Versões fixadas em `gradle/libs.versions.toml` (fonte única). AGP 9 com Kotlin embutido: **não** aplicar `org.jetbrains.kotlin.android` nem `kapt`; processadores de anotação vão por KSP. **Leia a doc da versão instalada** antes de usar uma API; a memória e o brief não são fonte.
-- minSdk 26 (Android 8), targetSdk 36 (exigência da Play desde 31/08/2026), compileSdk 37. JDK 21 na bancada e no CI.
+- minSdk 26 (Android 8), targetSdk 36 (exigência da Play desde 31/08/2026), compileSdk 37.1. JDK 21 na bancada e no CI.
 - Offline-first: o Room é a fonte da verdade. Nada no MVP depende de rede. Sem servidor, sem banco remoto e sem pagamento no MVP (nuvem e cobrança só na fase 6).
 - Um módulo `:app`, pacotes por funcionalidade (`garagem`, `diario`, `plano`, `numeros`, `localizacao`, `rota`, `backup`) e `core` para o que é compartilhado.
 

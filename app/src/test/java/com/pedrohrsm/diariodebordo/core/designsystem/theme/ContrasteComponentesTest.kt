@@ -450,11 +450,11 @@ class ContrasteComponentesTest {
 
         val item = fonte("ListItem", ListItemDefaults.colors())
         grupo("ListItem") {
-            texto("título/item", item["headlineColor"], item["containerColor"], os, sf)
-            texto("texto de apoio/item", item["supportingTextColor"], item["containerColor"], osv, sf)
-            texto("sobretítulo/item", item["overlineColor"], item["containerColor"], osv, sf)
-            forma("ícone inicial/item", item["leadingIconColor"], item["containerColor"], osv, sf)
-            forma("ícone final/item", item["trailingIconColor"], item["containerColor"], osv, sf)
+            texto("título/item", item["contentColor"], item["containerColor"], os, sf)
+            texto("texto de apoio/item", item["supportingContentColor"], item["containerColor"], osv, sf)
+            texto("sobretítulo/item", item["overlineContentColor"], item["containerColor"], osv, sf)
+            forma("ícone inicial/item", item["leadingContentColor"], item["containerColor"], osv, sf)
+            forma("ícone final/item", item["trailingContentColor"], item["containerColor"], osv, sf)
         }
 
         val chave = fonte("Switch", coresSwitchDiario())
@@ -619,6 +619,10 @@ class ContrasteComponentesTest {
          * ou que casa com campo já coberto por par, reprova.
          */
         val ISENCOES = listOf(
+            Isencao(
+                """ListItem/ListItemColors\.(selected|dragged)[A-Za-z]*Color""",
+                "o ListItem do app não é selecionável nem arrastável: o componente fixa os dois estados em falso",
+            ),
             Isencao(
                 """(OutlinedButton|TextButton|TextButton em AlertDialog)/ButtonColors\.containerColor""",
                 "contêiner transparente: o par é contra o fundo da tela ou do diálogo",
